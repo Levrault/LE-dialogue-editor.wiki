@@ -1,6 +1,6 @@
-# What is the Levrault Dialogue Editor?
+# What is the LE Dialogue Editor?
 
-The *Levrault Dialogue Editor* is an standalone application, made with the [Godot Engine](https://godotengine.org/), created with the main purpose to manage tiny but complex dialogues.
+The *LE Dialogue Editor* is an standalone application, made with the [Godot Engine](https://godotengine.org/), created with the main purpose to manage tiny but complex dialogues.
 
 ![banner](./images/banner.jpg)
 
@@ -19,7 +19,7 @@ If you want to create **visual novel** or a **story driven game with non-linear 
 
 
 
-But if you want to create small conversations between multiples characters, Levrault Dialogue Editor should do the job. It support
+But if you want to create small conversations between multiples characters, LE Dialogue Editor should do the job. It support
 
 - Localization
 - Character name and portrait
