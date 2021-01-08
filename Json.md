@@ -341,23 +341,60 @@ Every property represented by an UUID is a [dialogue node](./Nodes#dialogue-node
 
 
 
-## Choices
+## Choices (optional)
+
+Choices are multiple answer/choice/selectable options that the player can choose.
+They can be conditioned, like a certain choice won't be available if conditions aren't met.
+Conditions should prevent duplicate multiple dialogues and made a more readable tree. When
+a condition is set, a conditions array is pointing to the choice UUID. 
 
 
-
+`   "choices": [``
+     `{ ``
+       `"text": { ``
+		  `"uuid": "choice uuid"``
+         `"en": "c1", ``
+         `"fr": "" ``
+       `}, ``
+       `"next": "" ``
+     `},``
+     `{ "text": { "en": "c2", "fr": "" }, "next": "" }``
+   `],``
+   `"conditions": [``
+     `{``
+       `"has_meet": { "value": true, "operator": "equal", "type": "boolean" },``
+       `"next": "refer to choices's uuid"``
+     `}``
+   `],`
 
 
 ## Conditions
+Conditions will add the conditions params to the left connected node.
+Conditions determine when the right node can be displayed. It can be another dialogue if the choices parameter isn't there but if the choices option is present, the conditions can determine if the choice is gonna be display or not.
 
-
+`   "conditions": [`
+      `{ "next": "fd6200dc-6623-4e20-96a0-61ba6632be15" },`
+      `{`
+        `"live": { "value": 3, "operator": "equal", "type": "int" },`
+        `"next": "7c7d4384-8bc4-487f-b560-98184ec06141"`
+      `},`
+    `], `
 
 
 
 ## Signals
+Directly related to Godot's signal pattern. 
+When read by the dialogue system, he should emit a signal with the params
+4 types are managed for the moment
+Empty, String, Vector2, Number
 
 
+`    "signals": {`
+      `"camera_shake": { "Vector2": { "x": "100", "y": "20" } },`
+      `"camera_animation_duration": { "Number": "250" }`
+    `}`
 
 
 
 ## __editor
-
+All the editor data are saved here. You don't need to know more about it.
