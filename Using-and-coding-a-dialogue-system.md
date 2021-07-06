@@ -29,7 +29,7 @@ My explanations are based on my working example made with Godot Engine that can 
 
 
 
-![system](.\images\system.png)
+![system](./images/system.png)
 
 
 
@@ -49,7 +49,7 @@ Check [my platformer starter pack](https://github.com/Levrault/Levrault-s-2D-pla
 
 If we check at my player scene, you will see an Area2D called `NpcInteraction`
 
-![player_scene](.\images\player_scene.png)
+![player_scene](./images/player_scene.png)
 
 
 
@@ -155,7 +155,7 @@ func _interact() -> void:
 
 
 
-![npc_scene](.\images\npc_scene.png)
+![npc_scene](./images/npc_scene.png)
 
 
 
@@ -471,7 +471,7 @@ func _emit_dialogue_signal(signals: Dictionary) -> void:
 
 This script manage most of the DialogueBox state. 
 
-![dialogue_box_scene](.\images\dialogue_box_scene.png)
+![dialogue_box_scene](./images/dialogue_box_scene.png)
 
 
 
