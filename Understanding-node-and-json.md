@@ -304,10 +304,26 @@ Right connection rules (output connection)
 Empty, String, Vector2, Number
 
 ```json
-    "signals": {
-      "camera_shake": { "Vector2": { "x": "100", "y": "20" } },
-      "camera_animation_duration": { "Number": "250" }
-    }
+    "f240e052-cea1-4e61-aa80-c927f5015fff": {
+        "name": "Actor1",
+        "portrait": "res://assets/examples/godot.png",
+        "text": {
+            "en": "Hey, I know you!",
+            "fr": ""
+        },
+        "parent": "5fdfd233-bb75-4a80-890e-383dd9ab478c",
+        "signals": {
+            "hide_ui": {},
+            "camera_offset": {
+                "Vector2": {
+                    "x": "10",
+                    "y": "20"
+                }
+            },
+            "camera_shake": {},
+            "parent": "f240e052-cea1-4e61-aa80-c927f5015fff"
+        }
+    },
 ```
 
 
